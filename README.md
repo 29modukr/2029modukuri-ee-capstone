@@ -52,6 +52,7 @@ Tutorials and references:
 * **Timeline:** [Embed your Gantt chart project schedule-I will provide the template]
 * **Deadline Reflection:** [Discuss whether you met your deadlines] [If you did not meet your deadlines, explain why not, noting that most projects do not go according to plan]
 
+
 ## 4. Engineering & Circuitry
 * **Simulations:** [Include documentation and screenshots of your simulation in Wokwi ]
 * **Prototype:** [Include documentation and video of your breadbaord circuit working]
