@@ -151,8 +151,6 @@ The case is designed to print with no supports, using 45 degree chamfers and slo
 
 [Open the Gantt chart in Google Sheets](https://docs.google.com/spreadsheets/d/1fu5KWHMN7Xn52tfttXx1kKnPCDeHtMIe5XGPdFE6a0Q/edit?usp=sharing)
 
-![Gantt chart](assets/images/gantt-chart.png)
-
 The chart runs from November 9, the class start date, to December 22, when the documentation and the GitHub commit were finished. The case was printed on December 10, the board was soldered and re-soldered between December 10 and 15, and the presentation was on December 16.
 
 The original plan from the proposal started on October 19, with a 50-minute class each day. Week 1 was for ordering parts, breadboarding the encoder, LED ring and buzzer, starting the CAD, and starting the Wi-Fi sync side. Week 2 was for finishing the timer logic and presence pausing and sending the first Wi-Fi event from the device. Week 3 was for soldering the main board, printing the enclosure (two rounds) and the knob, and assembling it. Week 4 was for testing, bug fixes, documentation and the demo.
@@ -202,9 +200,9 @@ The simulation is online at [FocusDesk on Wokwi](https://wokwi.com/projects/4835
 
 The Wokwi simulation matches the design as it stands now. It has the Seeed XIAO ESP32-C6, a 24-LED ring, a TM1637 display, a KY-040 encoder and an HC-SR04 ultrasonic sensor, so the actual firmware runs on the same pins as the real build. On December 15 it was updated to match the final build, replacing the PIR with the HC-SR04 and swapping the encoder's DT and SW pins to match how the real board was soldered.
 
-![Wokwi circuit running focus session](assets/images/wokwi-1-running.png)
+![Wokwi circuit running a focus session](assets/images/wokwi-1-running.png)
 
-![Wokwi circuit running break session](assets/images/wokwi-2-running.png)
+![Wokwi circuit running a break](assets/images/wokwi-2-running.png)
 
 The Wokwi runs were simple tests to check that the firmware runs on the XIAO with these parts and pins.
 
