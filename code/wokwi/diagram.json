@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "author": "Rohan",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-xiao-esp32-c6", "id": "esp", "top": 0, "left": 0, "attrs": { "serialInterface": "USB_SERIAL_JTAG" } },
+    { "type": "wokwi-ky-040", "id": "enc", "top": -60, "left": -260, "attrs": {} },
+    { "type": "wokwi-hc-sr04", "id": "sonar", "top": 110, "left": -300, "attrs": { "distance": "60" } },
+    { "type": "wokwi-led-ring", "id": "ring", "top": -290, "left": 150, "attrs": { "pixels": "24" } },
+    { "type": "wokwi-tm1637-7segment", "id": "disp", "top": -60, "left": 180, "attrs": { "color": "red", "type": "colon" } },
+    { "type": "wokwi-pushbutton", "id": "btnStart", "top": 40, "left": 200, "attrs": { "color": "green", "label": "SKIP", "key": "s" } },
+    { "type": "wokwi-pushbutton", "id": "btnBreaks", "top": 110, "left": 200, "attrs": { "color": "blue", "label": "BREAKS", "key": "b" } },
+    { "type": "wokwi-buzzer", "id": "bz", "top": 170, "left": 60, "attrs": { "volume": "0.2" } }
+  ],
+  "connections": [
+    [ "enc:CLK", "esp:D2", "blue", [] ],
+    [ "enc:DT", "esp:D0", "cyan", [] ],
+    [ "enc:SW", "esp:D1", "violet", [] ],
+    [ "enc:VCC", "esp:3V3", "orange", [] ],
+    [ "enc:GND", "esp:GND", "black", [] ],
+    [ "sonar:TRIG", "esp:D6", "green", [] ],
+    [ "sonar:ECHO", "esp:D7", "yellow", [] ],
+    [ "sonar:VCC", "esp:5V", "red", [] ],
+    [ "sonar:GND", "esp:GND", "black", [] ],
+    [ "ring:DIN", "esp:D10", "blue", [] ],
+    [ "ring:VCC", "esp:5V", "red", [] ],
+    [ "ring:GND", "esp:GND", "black", [] ],
+    [ "disp:CLK", "esp:D9", "purple", [] ],
+    [ "disp:DIO", "esp:D3", "green", [] ],
+    [ "disp:VCC", "esp:3V3", "orange", [] ],
+    [ "disp:GND", "esp:GND", "black", [] ],
+    [ "btnStart:1.l", "esp:D4", "violet", [] ],
+    [ "btnStart:2.l", "esp:GND", "black", [] ],
+    [ "btnBreaks:1.l", "esp:D5", "magenta", [] ],
+    [ "btnBreaks:2.l", "esp:GND", "black", [] ],
+    [ "bz:2", "esp:D8", "orange", [] ],
+    [ "bz:1", "esp:GND", "black", [] ]
+  ],
+  "dependencies": {}
+}
