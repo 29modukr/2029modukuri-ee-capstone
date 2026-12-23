@@ -234,7 +234,9 @@ Switching sensors meant changing a lot of other things too.
 
 ### Breadboard Prototype
 
-A classmate filmed the breadboard working and has the video. It will be added here when school starts again.
+<video src="assets/media/breadboard-video.mp4" controls width="640"></video>
+
+[Breadboard video](assets/media/breadboard-video.mp4)
 
 Before soldering, every real part was tested on a solderless breadboard using the same hole positions as the final soldered board, so whatever worked there was exactly what got soldered. Parts went on one at a time, and each one was checked in the Serial Monitor before the next was added. The order was the XIAO alone, then the display, the LED ring (through the 74AHCT125), the knob, SKIP and BREAKS, the sensor and the piezo. The code was in test mode, where 1 focus minute lasts 1 second, so no test needed a 25-minute wait.
 
@@ -283,8 +285,8 @@ These are the settings on the final build, in `config.h`.
 **Part 1. Code and simulation**
 
 1. The software needed is Arduino IDE 2, the **esp32** board package (3.x), and the **Adafruit NeoPixel** and **TM1637** (Avishay Orpaz) libraries.
-2. The sketch is [`code/focusdesk/focusdesk.ino`](code/focusdesk/focusdesk.ino). Tools > Board is set to **XIAO_ESP32C6**, and Tools > **USB CDC On Boot** is set to **Enabled**.
-3. For the first upload, `FOCUSDESK_TEST_MODE` is set to `1` in `config.h` for 1-second minutes, and the code goes onto the XIAO by itself. The Serial Monitor at 115200 should show the `[boot] FocusDesk ready` line.
+2. The sketch is [`code/focusdesk/focusdesk.ino`](code/focusdesk/focusdesk.ino).
+3. For the first upload, `FOCUSDESK_TEST_MODE` is set to `1` in `config.h` for 1-second minutes. The Serial Monitor at 115200 should show the `[boot] FocusDesk ready` line.
 4. The [Wokwi simulation](https://wokwi.com/projects/483530932539776001) is an optional way to see how it should behave.
 
 **Part 2A. Test on a solderless breadboard**
